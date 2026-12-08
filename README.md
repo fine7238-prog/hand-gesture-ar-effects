@@ -41,6 +41,16 @@ python hand_ar_effects.py       # 옵션: --camera 1 --width 640 --height 480 --
 | `l` | 손 관절 표시 켜기/끄기 |
 | `c` | 이펙트 초기화 |
 
+## 에이전트 스킬로 설치
+
+이 프로그램을 만들고 실행하는 방법을 담은 에이전트 스킬(`skills/hand-gesture-ar`)도 들어 있습니다.
+
+```bash
+npx skills add fine7238-prog/hand-gesture-ar-effects
+```
+
+설치 후 에이전트에게 "손 제스처 웹캠 이펙트 만들어줘"처럼 요청하면 됩니다.
+
 ## 요구 사항
 
 - Python 3.9+
